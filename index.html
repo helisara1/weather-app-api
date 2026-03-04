@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClimaNow</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="default-bg">
+
+<nav class="navbar">
+  <div class="nav-left">
+    <span class="logo-icon">☀️</span>
+    <h2 class="logo">ClimaNow</h2>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Weather</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+
+  <div class="nav-buttons">
+    <button id="unitToggle">°C / °F</button>
+    <button id="darkModeToggle">🌙</button>
+  </div>
+</nav>
+
+<main>
+
+<div class="container">
+
+<h1>🌎 ClimaNow</h1>
+
+<div class="search-area">
+<input type="text" id="cityInput" placeholder="Enter city name">
+<ul id="citySuggestions" class="city-suggestions"></ul>
+</div>
+<br><br>
+<button id="searchBtn">Search</button>
+<button id="locationBtn">Use My Location</button>
+
+<div id="weatherResult"></div>
+<div id="forecastResult" class="forecast-container"></div>
+
+</div>
+
+<section id="about" class="about-section">
+<div class="about-container">
+
+<h2>About ClimaNow</h2>
+
+<p>
+ClimaNow is a smart weather app providing real-time weather
+updates,daily forecasts,dark mode,autocomplete for cities,search with current location and beautiful dynamic backgrounds.It has
+a user-friendly interface.
+</p>
+
+</div>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
